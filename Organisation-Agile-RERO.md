@@ -17,7 +17,7 @@
 
 **Présences requises :** Devs, SM
 
-**Présences facultatives :** PO
+**Présences facultatives :** PO, groupe PO
 
 **Horaire :** 9h45 du lundi au jeudi ([Zoom](https://us04web.zoom.us/j/3677813573?pwd=a1RKaURvbG9rZXZXV0V2UVRaSEV3QT09))
 
@@ -37,9 +37,8 @@
 
 **Objectifs :** 
 
-* Préciser et adapter les spécifiations des PBI priorisés (discussion devs/PO)
+* Clarifier, préciser et adapter les spécifiations des PBI priorisés (discussion devs/PO)
 * Estimer l'effort requis des PBI priorisés ([Scrum Poker](https://www.scrumpoker-online.org/fr/room/100211/scrum-poker))
-* 
 
 **Timebox :** 2h (ILS) + 1h (SONAR)
 
