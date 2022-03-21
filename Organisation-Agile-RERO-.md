@@ -1,0 +1,87 @@
+# Acronymes et définitions
+
+*PBI :* Product Backlog Item
+*PO :* Product Owner
+*SM :* Scrum Master
+
+# Événements
+
+## Daily Scrum
+
+**Objectifs :** 
+* Inspecter de la progression du sprint actuel
+* Adaptater le sprint backlog pour atteindre l'objectif du sprint
+* Se poser les questions : "Sur quoi ai-je progressé hier ? Sur quoi vais-je progresser aujourd'hui aujourd'hui ? Quels sont les obstacles qui peuvent m'empêcher de progresser ?"
+
+**Timebox :** 15min (ILS) + 15min (SONAR)
+
+**Présences requises :** Devs, SM
+
+**Présences facultatives :** PO
+
+**Horaire :** 9h45 du lundi au jeudi ([Zoom](https://us04web.zoom.us/j/3677813573?pwd=a1RKaURvbG9rZXZXV0V2UVRaSEV3QT09))
+
+## Groupe PO
+
+**Objectif :** Prioriser les items du Product Backlog
+
+**Timebox :** 1h30 (ILS) + 30min (SONAR)
+
+**Présences requises :** Groupe PO
+
+**Présences facultatives :** Devs
+
+**Horaire :** Mardi 10h15, une semaine avant le grooming
+
+## Backlog grooming
+
+**Objectifs :** 
+
+* Préciser et adapter les spécifiations des PBI priorisés (discussion devs/PO)
+* Estimer l'effort requis des PBI priorisés ([Scrum Poker](https://www.scrumpoker-online.org/fr/room/100211/scrum-poker))
+* 
+
+**Timebox :** 2h (ILS) + 1h (SONAR)
+
+**Présences requises :** PO, SM, Devs
+
+**Présences facultatives :** Groupe PO
+
+**Horaire :**
+
+## Sprint planning
+
+**Objectifs :** 
+
+* Estimer les ressources à disposition pour le prochain sprint
+* Définir un sprint goal
+* Remplir le prochain Sprint Backlog avec des PBI et les items non-terminés du sprint précédent
+* Se mettre d'accord sur un nombre d'items à inclure dans le sprint selon les ressources à disposition des Devs et les priorités du PO
+
+**Timebox :** 1h (ILS) + 30min (SONAR)
+
+**Présences requises :** PO, Devs, SM
+
+**Présences facultatives :** Groupe PO
+
+**Horaire :**
+
+## Sprint review
+
+**Objectifs :** 
+
+**Timebox :** 2h (ILS) / 1h (SONAR)
+
+**Présences requises :** Groupe PO, Devs, SM, Clients
+
+**Horaire :**
+
+## Sprint rétrospective
+
+**Objectifs :** 
+
+**Timebox :** 1h30 (ILS) + 30min (SONAR)
+
+**Présences requises :** PO, Devs, SM
+
+**Horaire :** 
