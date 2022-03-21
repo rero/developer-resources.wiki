@@ -1,7 +1,9 @@
 # Acronymes et définitions
 
 *PBI :* Product Backlog Item
+
 *PO :* Product Owner
+
 *SM :* Scrum Master
 
 # Événements
