@@ -2,6 +2,19 @@
 
 **PBI :** Product Backlog Item / **PO :** Product Owner / **SM :** Scrum Master
 
+## Definition of Done
+
+Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critères suivants :
+
+* Le code source est rédigé
+* Le code source a été *review* par au moins deux développeurs
+* Les tests sur Github Actions passent avec succès
+* Firefox et Chromium sont compatibles
+* Les *acceptance criteria* (pour les *user stories*) sont remplis
+* La fonctionnalité a été testée en local (par le développeur)
+* La fonctionnalité a été testée et approuvée sur l'instance `dev` (par le groupe PO)
+* Le code source a été mergé sur la branche `staging`
+
 # Événements
 
 ## Daily Scrum
