@@ -18,7 +18,7 @@ Aly Badr, Bertrand Zuchuat, Johnny Mariéthoz, Laurent Dubois, Peter Weber, Rena
 
 *Ce groupe assiste le Product Owner et participe à la gestion et la priorisation du Product Backlog*
 
-Benoît Erken, Bertrand Zuchuat, Joëlle Dosimont, Mana Deweerdt, Nicolas Prongué, Pascal Repond, Thierry Clavel
+Benoît Erken, Bertrand Zuchuat, Joëlle Dosimont, Mana Deweerdt, Pascal Repond, Thierry Clavel
 
 ## User group
 
