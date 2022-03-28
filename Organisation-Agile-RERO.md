@@ -93,8 +93,12 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Objectifs :**
 
+* Inspecter l'équipe (individus, interactions, processus, définitions)
+* Identifier ce qui se passe bien ainsi que ce qui pourrait être amélioré
+* Prendre des mesures directes pour adapter les processus dans le prochain sprint
+
 **Timebox :** 1h30 (ILS) + 30min (SONAR)
 
 **Présences requises :** PO, Devs, SM
 
-**Horaire :**
+**Horaire :** Le jour avant le planning (14h00)
