@@ -1,8 +1,10 @@
-# Acronymes et définitions
+# Organisation Agile RERO+
+
+## Acronymes et définitions
 
 **PBI :** Product Backlog Item / **PO :** Product Owner / **SM :** Scrum Master
 
-## Definition of Done
+### Definition of Done
 
 Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critères suivants :
 
@@ -15,12 +17,13 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 * La fonctionnalité a été testée et approuvée sur l'instance `dev` (par le groupe PO)
 * Le code source a été mergé sur la branche `staging`
 
-# Événements
+## Événements
 
-## Daily Scrum
+### Daily Scrum
 
-**Objectifs :** 
-* Inspecter de la progression du sprint actuel
+**Objectifs :**
+
+* Inspecter la progression du sprint actuel
 * Adaptater le sprint backlog pour atteindre l'objectif du sprint
 * Se poser les questions : "Sur quoi ai-je progressé hier ? Sur quoi vais-je progresser aujourd'hui aujourd'hui ? Quels sont les obstacles qui peuvent m'empêcher de progresser ?"
 
@@ -32,7 +35,7 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Horaire :** 9h45 du lundi au jeudi ([Zoom](https://us04web.zoom.us/j/3677813573?pwd=a1RKaURvbG9rZXZXV0V2UVRaSEV3QT09))
 
-## Groupe PO
+### Groupe PO
 
 **Objectif :** Prioriser les items du Product Backlog
 
@@ -44,9 +47,9 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Horaire :** Mardi 10h15, une semaine avant le grooming
 
-## Backlog grooming
+### Backlog grooming
 
-**Objectifs :** 
+**Objectifs :**
 
 * Clarifier, préciser et adapter les spécifiations des PBI priorisés (discussion devs/PO)
 * Estimer l'effort requis des PBI priorisés ([Scrum Poker](https://www.scrumpoker-online.org/fr/room/100211/scrum-poker))
@@ -59,9 +62,9 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Horaire :**
 
-## Sprint planning
+### Sprint planning
 
-**Objectifs :** 
+**Objectifs :**
 
 * Estimer les ressources à disposition pour le prochain sprint
 * Définir un sprint goal
@@ -76,9 +79,9 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Horaire :**
 
-## Sprint review
+### Sprint review
 
-**Objectifs :** 
+**Objectifs :**
 
 **Timebox :** 2h (ILS) / 1h (SONAR)
 
@@ -86,12 +89,12 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Horaire :**
 
-## Sprint rétrospective
+### Sprint rétrospective
 
-**Objectifs :** 
+**Objectifs :**
 
 **Timebox :** 1h30 (ILS) + 30min (SONAR)
 
 **Présences requises :** PO, Devs, SM
 
-**Horaire :** 
+**Horaire :**
