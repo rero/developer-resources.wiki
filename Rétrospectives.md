@@ -1,7 +1,9 @@
 ## Sprint Retrospective 53 - Sprint du 2 au 29 mars
 
 **Horaire**: 2022-03-29, 14:00
+
 **Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
 **Objectifs**: Inspecter l'équipe (individus, interactions, processus, définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être amélioré ; Prendre des mesures directes pour adapter les processus dans le prochain sprint
 
 ### RERO ILS
@@ -35,7 +37,9 @@
 ## Sprint Retrospective 52
 
 **Time**: 2022-03-01, 14:00
+
 **Time Box**: 1h½ max, 1h is better!
+
 **Goal**: What went good, what went bad. Think about people, relationships, workflows, tools.
 
 ### RERO ILS
