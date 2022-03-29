@@ -1,4 +1,4 @@
-## Sprint Retrospective 53 - Sprint du 2 au 29 mars
+## Sprint du 2 au 29 mars
 
 **Horaire**: 2022-03-29, 14:00
 
