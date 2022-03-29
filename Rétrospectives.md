@@ -10,29 +10,61 @@
 
 **Bien**
 
-* 
+* Retour d'Aly (IIIII)
+* Bien avancé, bonne dynamique, bonne communication
+* Le workflow RT s'améliore (II)
+* Travail sur l'amélioration du processus de release
+* Malgré la charge de travail d'UCL, bonne disponiblité
+* Retour de Renaud sur le dev
+* Pascal Scrum Master (IIIIIII)
+* Nouveau dossier lecteur prêt
+* Scripts de déploiement
+* Workshops RERO ILS bientôt
+* Le projet BN, le système RERO ILS fonctionne en tant que tel pour BN (I)
 
 **À améliorer**
 
-* 
+* Digressions
+* Manque de précisions sur certaines specs
+* Préciser la priorisation
+* Problèmes d'estimations, issues qui prennent trop de temps
+* Ne pas vouloir aller trop vite pour les quick-fix
+* Trop de quick-fix
+* Ne pas oublier la Definition of Done
+* Manque des GND dans MEF, à vérifier
+* Diversifier les tâches de Valeria
+* Monitoring du matin, tournus à mettre en place, affiner l'analyse des erreurs Sentry
+* Pas entamé l'US Data management (II)
 
 **Plan d'action - mesures à prendre**
 
-* 
+* Se lancer sur l'US Data Management
+* Priorisation, amélioration
+* Standardiser, documenter le processus de monitoring
 
 ### SONAR
 
 **Bien**
 
-* 
+* Workshops SONAR par JMA et NPR (IIII)
+* Documentation, déploiement (II)
+* Quand même de l'avancement malgré les ressources
+* Gestion des dépendances et maintenance (poetry, invenio-records-resources)
 
 **À améliorer**
 
-* 
+* Clarté du scrum process (rôles) (III)
+* Pas assez d'importance par rapport à RERO ILS
+* Issues à mieux spécifier (II)
+* Planifier des issues simples pour aider les débutants à se mettre dedans (II)
+* Toujours des lenteurs de tests et de reviews (II)
+* Enchaînements des events lourd (II)
+* US data management pas entamée
 
 **Plan d'action - mesures à prendre**
 
-* 
+* Mise en oeuvre plus stricte des events Scrum, réduire les digressions
+* Décaler les sprints?
 
 ## Sprint Retrospective 52
 
