@@ -11,35 +11,34 @@
 **Bien**
 
 * Retour d'Aly (IIIII)
-* Bien avancé, bonne dynamique, bonne communication
+* Bien avancé dans le sprint, bonne dynamique, bonne communication
 * Le workflow RT s'améliore (II)
 * Travail sur l'amélioration du processus de release
-* Malgré la charge de travail d'UCL, bonne disponiblité
-* Retour de Renaud sur le dev
+* Malgré la charge de travail d'UCL, bonne disponiblité de l'équipe en soutien (paires, reviews, etc.)
+* Retour de Renaud sur le travail de dev
 * Pascal Scrum Master (IIIIIII)
-* Nouveau dossier lecteur prêt
+* Travail sur le nouveau dossier lecteur
 * Scripts de déploiement
 * Workshops RERO ILS bientôt
 * Le projet BN, le système RERO ILS fonctionne en tant que tel pour BN (I)
 
 **À améliorer**
 
-* Digressions
-* Manque de précisions sur certaines specs
-* Préciser la priorisation
-* Problèmes d'estimations, issues qui prennent trop de temps
-* Ne pas vouloir aller trop vite pour les quick-fix
-* Trop de quick-fix
+* Digressions lors des Scrum events
+* Manque de précisions sur certaines specs d'issues du sprint backlog
+* Préciser la priorisation des issues
+* Problèmes d'estimations, issues qui prennent trop de temps (exemple: Holdings requests estimée à 1, a pris tout le sprint)
+* Ne pas vouloir aller trop vite pour les quick-fix, on finit par perdre du temps, et on doit faire trop de quick-fix
 * Ne pas oublier la Definition of Done
 * Manque des GND dans MEF, à vérifier
-* Diversifier les tâches de Valeria
+* Diversifier les tâches de Valeria, intégration dans l'équipe
 * Monitoring du matin, tournus à mettre en place, affiner l'analyse des erreurs Sentry
 * Pas entamé l'US Data management (II)
 
 **Plan d'action - mesures à prendre**
 
 * Se lancer sur l'US Data Management
-* Priorisation, amélioration
+* Amélioration de la procédure de priorisation des issues
 * Standardiser, documenter le processus de monitoring
 
 ### SONAR
@@ -47,24 +46,24 @@
 **Bien**
 
 * Workshops SONAR par JMA et NPR (IIII)
-* Documentation, déploiement (II)
-* Quand même de l'avancement malgré les ressources
+* Documentation et scripts de déploiement (II)
+* Quand même de l'avancement malgré le peu de ressources
 * Gestion des dépendances et maintenance (poetry, invenio-records-resources)
 
 **À améliorer**
 
-* Clarté du scrum process (rôles) (III)
+* Manque de clarté du scrum process (rôles) (III)
 * Pas assez d'importance par rapport à RERO ILS
 * Issues à mieux spécifier (II)
-* Planifier des issues simples pour aider les débutants à se mettre dedans (II)
-* Toujours des lenteurs de tests et de reviews (II)
-* Enchaînements des events lourd (II)
+* Il faudrait planifier des issues simples pour aider les débutants dans le projet à s'impliquer (II)
+* Toujours des lenteurs de tests et de reviews, lié au manque de ressources (II)
+* Enchaînements des events (RERO ILS suivi de SONAR) lourd (II)
 * US data management pas entamée
 
 **Plan d'action - mesures à prendre**
 
-* Mise en oeuvre plus stricte des events Scrum, réduire les digressions
-* Décaler les sprints?
+* Mise en œuvre plus stricte des règles pour les events Scrum = réduire les digressions
+* Décaler les sprints entre RERO ILS et SONAR?
 
 ## Sprint Retrospective 52
 
