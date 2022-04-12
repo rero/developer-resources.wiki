@@ -15,7 +15,7 @@
 - `v1.10.0` (avril 2022)
   - [Holdings request](https://github.com/rero/rero-ils/pull/2651) (@vgranata)
   - Profil-lecteur : [afficher 20 prêts](https://github.com/rero/rero-ils-ui/pull/824), [trier par date d'échéance](https://github.com/rero/rero-ils-ui/pull/774), [garder le viewcode dans l'URL](https://github.com/rero/rero-ils/pull/2681) (@Garfield-fr et @vgranata)
-  - [Mention d'édition dans la vue brève des documents](https://github.com/rero/rero-ils/issue/2429) ; [Complément de titre dans la vue brève des documents](https://github.com/rero/rero-ils/issue/2335) (@zannkukai)
+  - Vue brève des documents: [Mention d'édition](https://github.com/rero/rero-ils/issue/2429) ; [Complément de titre](https://github.com/rero/rero-ils/issue/2335) (@zannkukai)
   - [Calcul des dates à l'heure d'été](https://github.com/rero/rero-ils/pull/2760) (@jma)
   - [Mise à jour des items avec l'état de collection parent](https://github.com/rero/rero-ils/pull/2747) (@BadrAly)
   - [Comportement lors de l'annulation des demandes](https://github.com/rero/rero-ils/pull/2756) (@BadrAly)
