@@ -20,5 +20,7 @@
   - [Mise à jour des items avec l'état de collection parent](https://github.com/rero/rero-ils/pull/2747) @BadrAly)
   - [Correction du problème OAuth](https://github.com/rero/rero-ils/pull/2757) (@jma)
   - [Comportement lors de l'annulation des demandes](https://github.com/rero/rero-ils/pull/2756) (@BadrAly)
+  - [Statistiques](https://github.com/rero/rero-ils/pull/2661) (@vgranata)
+- Questions, discussions
 
 
