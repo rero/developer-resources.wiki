@@ -1,10 +1,12 @@
 ## Sprint 52-53 (`v1.9.0` et `v1.10.0`)
 
-**Horaire:** 2022-04-25, 10h30
+**Horaire :** 2022-04-25, 10h30
 
-**Timebox:** 2h max
+**Lieu :** Zoom: https://us02web.zoom.us/j/87611490535?pwd=OHZwTTNJQWUrMDVvaCs1QnNxcFZ0QT09 (Code secret : 852207)
 
-**Objectifs:** Présenter les nouveautés du système aux client·e·s et utilisateur·trice·s.
+**Timebox :** 2h max
+
+**Objectifs :** Présenter les nouveautés du système aux client·e·s et utilisateur·trice·s.
 
 - Intro (@PascalRepond)
 - `v1.9.0` (mars 2022)
