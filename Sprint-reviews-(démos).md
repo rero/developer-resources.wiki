@@ -18,7 +18,7 @@
   - **Démo** [Holdings request](https://github.com/rero/rero-ils/pull/2651) (@vgranata)
   - **Démo** [Statistiques](https://github.com/rero/rero-ils/pull/2661) (@vgranata)
   - **Démo** Profil-lecteur : [afficher 20 prêts](https://github.com/rero/rero-ils-ui/pull/824), [trier par date d'échéance](https://github.com/rero/rero-ils-ui/pull/774), [garder le viewcode dans l'URL](https://github.com/rero/rero-ils/pull/2681) (@Garfield-fr et @vgranata)
-  - **Démo** Vue brève des documents: [Mention d'édition](https://github.com/rero/rero-ils/issue/2429) ; [Complément de titre](https://github.com/rero/rero-ils/issue/2335) (@zannkukai)
+  - **Démo** Vue brève des documents: [Mention d'édition](https://github.com/rero/rero-ils/issues/2429) ; [Complément de titre](https://github.com/rero/rero-ils/issues/2335) (@zannkukai)
   - **Mention** [Calcul des dates à l'heure d'été](https://github.com/rero/rero-ils/pull/2760) (@jma)
   - **Démo** [Mise à jour des items avec l'état de collection parent](https://github.com/rero/rero-ils/pull/2747) (@BadrAly)
   - **Mention** [Comportement lors de l'annulation des demandes](https://github.com/rero/rero-ils/pull/2756) (@BadrAly)
