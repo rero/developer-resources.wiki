@@ -1,10 +1,101 @@
+## Sprint 54 (30 mars-4 mai 2022)
+
+**Horaire**: 2022-05-03, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus, 
+définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être 
+amélioré ; Prendre des mesures directes pour adapter les processus dans le 
+prochain sprint
+
+### RERO ILS
+
+ZENHUB
+
+Pour : IIIII
+
+Contre : II
+
+**Bien**
+
+* Retour de Renaud... et d'autres (IIII)
+* Démo (I)
+* Lancement des data management (II)
+* Update poetry (II)
+* PyChangelog
+* Solution de backup généralisé en cours de développement
+* Finalisation des accès à la base BN, pour montrer les possibilités de RERO 
+ILS, corrections pour porchaines migrations (I)
+* BAA: Réussi à bien équilibrer les tâches, organisation (RT, dev, db, etc.)
+* Partage des connaissances et apprentissage grâce aux paires (exemple Python 
+Debugger)
+* Bien avancé sur les issues/US
+* Bien exploré le spike sur les permissions
+
+**À améliorer**
+
+* Déploiement de la release
+* Beaucoup d'issues entamées mais peu de terminées
+* Permission spike qui n'a pas vraiment bougé (I)
+* Commit messages
+* JMA peu de temps pour prendre des US
+* WEP: Difficulté à équilibrer les tâches (RT, dev, etc.)
+* ZUB: Aimerait faire des paires sur rero-ils (python) pour rester à jour
+* Travail sur l'éditeur très complexe
+* Passage à Python 3.9 brutal, à mieux communiquer
+* Les issues complexes ne devraient pas forcément être prises par Valeria 
+(débute dans le projet)
+* Il commence à y avoir beaucoup de logique dans l'UI. La logique devrait 
+rester côté backend et 
+l'UI servir pour l'afichage.
+* Pas bien de créer des tâches dans les issues
+
+**Plan d'action - mesures à prendre**
+
+* Mettre en place formation Zenhub
+* Essayer de garder en tête la priorisation lorsqu'on prend des issues
+
+### SONAR
+
+**Bien**
+
+* Clarification des rôles PO (I)
+* Processus de release (I)
+* Apprentissage des déploiements de quick-fix (ZUB)
+* Update poetry
+
+**À améliorer**
+
+* Release assez maigre
+* Finir les issues presque terminées
+* Peu de temps pour démarrer les grosses tâches
+* ZUB: Impression d'être un peu tout seul sur SONAR
+* Mieux spécifier et documenter les issues pour éviter de devoir revenir dessus 
+après les tests
+* Voir si les specs sont complètes au grooming
+* Invenio-records-resource, commencé trop tôt
+* Utiliser les mêmes noms de classe qu'Invenio complexifie le travail
+* Manque de ressources humaines pour pouvoir se concentrer sur les grandes tâches
+* BAA: pas eu le temps de beaucoup travailler sur SONAR
+
+**Plan d'action - mesures à prendre**
+
+* Intégrer ZUB dans le processus de release
+* Porter de l'attention aux spécifcations des issues
+* Réfléchir à un moyen de ne pas bâcler SONAR au grooming notamment
+* Être encore plus strict pour les timebox
+
 ## Sprint 53 (2-29 mars 2022)
 
 **Horaire**: 2022-03-29, 14:00
 
 **Time Box**: 1h30 max RERO ILS / 30min max SONAR
 
-**Objectifs**: Inspecter l'équipe (individus, interactions, processus, définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être amélioré ; Prendre des mesures directes pour adapter les processus dans le prochain sprint
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus, 
+définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être 
+amélioré ; Prendre des mesures directes pour adapter les processus dans le 
+prochain sprint
 
 ### RERO ILS
 
