@@ -11,11 +11,10 @@ prochain sprint
 
 ### RERO ILS
 
-ZENHUB
+**ZENHUB**
 
-Pour : IIIII
-
-Contre : II
+* Pour : IIIII
+* Contre : II
 
 **Bien**
 
@@ -26,7 +25,7 @@ Contre : II
 * PyChangelog
 * Solution de backup généralisé en cours de développement
 * Finalisation des accès à la base BN, pour montrer les possibilités de RERO 
-ILS, corrections pour porchaines migrations (I)
+ILS, corrections pour prochaines migrations (I)
 * BAA: Réussi à bien équilibrer les tâches, organisation (RT, dev, db, etc.)
 * Partage des connaissances et apprentissage grâce aux paires (exemple Python 
 Debugger)
@@ -47,8 +46,7 @@ Debugger)
 * Les issues complexes ne devraient pas forcément être prises par Valeria 
 (débute dans le projet)
 * Il commence à y avoir beaucoup de logique dans l'UI. La logique devrait 
-rester côté backend et 
-l'UI servir pour l'afichage.
+rester côté backend et l'UI servir pour l'afichage.
 * Pas bien de créer des tâches dans les issues
 
 **Plan d'action - mesures à prendre**
@@ -105,7 +103,8 @@ prochain sprint
 * Bien avancé dans le sprint, bonne dynamique, bonne communication
 * Le workflow RT s'améliore (II)
 * Travail sur l'amélioration du processus de release
-* Malgré la charge de travail d'UCL, bonne disponiblité de l'équipe en soutien (paires, reviews, etc.)
+* Malgré la charge de travail d'UCL, bonne disponiblité de l'équipe en soutien 
+* (paires, reviews, etc.)
 * Retour de Renaud sur le travail de dev
 * Pascal Scrum Master (IIIIIII)
 * Travail sur le nouveau dossier lecteur
@@ -118,12 +117,15 @@ prochain sprint
 * Digressions lors des Scrum events
 * Manque de précisions sur certaines specs d'issues du sprint backlog
 * Préciser la priorisation des issues
-* Problèmes d'estimations, issues qui prennent trop de temps (exemple: Holdings requests estimée à 1, a pris tout le sprint)
-* Ne pas vouloir aller trop vite pour les quick-fix, on finit par perdre du temps, et on doit faire trop de quick-fix
+* Problèmes d'estimations, issues qui prennent trop de temps (exemple: Holdings 
+requests estimée à 1, a pris tout le sprint)
+* Ne pas vouloir aller trop vite pour les quick-fix, on finit par perdre du 
+temps, et on doit faire trop de quick-fix
 * Ne pas oublier la Definition of Done
 * Manque des GND dans MEF, à vérifier
 * Diversifier les tâches de Valeria, intégration dans l'équipe
-* Monitoring du matin, tournus à mettre en place, affiner l'analyse des erreurs Sentry
+* Monitoring du matin, tournus à mettre en place, affiner l'analyse des erreurs 
+Sentry
 * Pas entamé l'US Data management (II)
 
 **Plan d'action - mesures à prendre**
@@ -146,14 +148,16 @@ prochain sprint
 * Manque de clarté du scrum process (rôles) (III)
 * Pas assez d'importance par rapport à RERO ILS
 * Issues à mieux spécifier (II)
-* Il faudrait planifier des issues simples pour aider les débutants dans le projet à s'impliquer (II)
+* Il faudrait planifier des issues simples pour aider les débutants dans le 
+projet à s'impliquer (II)
 * Toujours des lenteurs de tests et de reviews, lié au manque de ressources (II)
 * Enchaînements des events (RERO ILS suivi de SONAR) lourd (II)
 * US data management pas entamée
 
 **Plan d'action - mesures à prendre**
 
-* Mise en œuvre plus stricte des règles pour les events Scrum = réduire les digressions
+* Mise en œuvre plus stricte des règles pour les events Scrum = réduire les 
+digressions
 * Décaler les sprints entre RERO ILS et SONAR?
 
 ## Sprint Retrospective 52
@@ -162,7 +166,8 @@ prochain sprint
 
 **Time Box**: 1h½ max, 1h is better!
 
-**Goal**: What went good, what went bad. Think about people, relationships, workflows, tools.
+**Goal**: What went good, what went bad. Think about people, relationships, 
+workflows, tools.
 
 ### RERO ILS
 
@@ -171,13 +176,17 @@ prochain sprint
 * \[iii\] Accueil de REP, formation, prise en main des dossiers
 * \[iiii\] Gestion de la release bien anticipée
 * Beaucoup de problèmes relevés sur la RC corrigés rapidement
-* \[iiii\] Scripts de déploiement, permet de prendre la main pour les développeurs sans déranger l'IT
+* \[iiii\] Scripts de déploiement, permet de prendre la main pour les 
+développeurs sans déranger l'IT
 * Retour de BAA
 * Nouvelle instance de MEF, gros travail fait par Peter
-* \[ii\] Le crash a permis d'apprendre qu'on est capable d'extraire des données même avec un événement comme celui-là
-* \[ii\] Le crash a permis de prendre des mesures en amont pour anticiper, mise en place de checklists et procédures de contrôle
+* \[ii\] Le crash a permis d'apprendre qu'on est capable d'extraire des données 
+même avec un événement comme celui-là
+* \[ii\] Le crash a permis de prendre des mesures en amont pour anticiper, mise 
+en place de checklists et procédures de contrôle
 * Instance de prod UCL stable
-* Les améliorations dans SONAR amènent de la stabilité et améliorent l'image des projets
+* Les améliorations dans SONAR amènent de la stabilité et améliorent l'image des 
+projets
 
 **Bad**
 
