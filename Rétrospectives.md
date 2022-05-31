@@ -1,3 +1,64 @@
+## Sprint 55 (5-31 mai 2022)
+
+**Horaire**: 2022-05-31, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus, 
+définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être 
+amélioré ; Prendre des mesures directes pour adapter les processus dans le 
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* Proxy pour l'UI
+* Bonne valeur du produit des développements
+* Paires de Valeria sur les facettes
+* Avancement sur l'éditeur (I)
+* Avancement sur d'autres projets (flask-wiki, rero-invenio-base)
+* Développement des connaissances au sein de l'équipe et partage des tâches (III)
+* Travail continu sur le monitoring
+* Bon déroulement du déploiement de la release
+* Aly: Bon équilibre du travail entre tâches et dév sur les projets
+* Arrive à la fin des mises à jour de MEF
+* Sprint backlog était vide ! Ca veut dire qu'on a bien travaillé
+
+**À améliorer**
+
+* Ne pas hésiter à demander des paires (Valeria)
+* Release directe d'un quick-fix à éviter
+* Lors de l'assignation des issues Sentry, réfléchir à la procédure pour réduire ces issues (I)
+* Facettes: développement très complexe, risque de confuser l'utilisateur
+* Il faudrait enregistrer systématiquement les séances avec des infos importantes/formations pour ne pas perdre des infos (I)
+* Encore à trouver comment gérer les notices supprimées de MEF
+
+**Plan d'action - mesures à prendre**
+
+* Enregistrement des séances importantes
+* PO: Essayer de prioriser des issues Sentry, permet de gagner du temps de monitoring
+
+### SONAR
+
+**Bien**
+
+* US bas niveau, bien de pouvoir mettre le nez là-dedans
+* Aly a rejoint le projet (IIII) + bien guidé par les collègues
+* Bon travail sur les URN (grosse US), partage de compétences (II)
+* Diagnostic sur les stats
+* Avancement sur rero-invenio-base, l'éditeur etc.
+
+**À améliorer**
+
+* Le code est différent de RERO ILS, besoin de chercher des choses parfois (II)
+* PR de mise à jour de invenio-records-resource qui ne bouge pas
+* Ne pas oublier que les développements en commun (ng-core, rero-invenio-base, etc.) profitent aussi à SONAR
+
+**Plan d'action - mesures à prendre**
+
+* Équilibre entre besoins du PO et travail de développement qui permet de gagner du temps (refactoring, rero-invenio-base, etc.)
+
 ## Sprint 54 (30 mars-4 mai 2022)
 
 **Horaire**: 2022-05-03, 14:00
