@@ -1,3 +1,54 @@
+## Sprint 56 (1-28 juin 2022)
+
+**Horaire**: 2022-06-28, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus, 
+définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être 
+amélioré ; Prendre des mesures directes pour adapter les processus dans le 
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* Montée de connaissances sur le backend
+* Arrivée à termes de plusieurs grosses US (II)
+* Séance développeurs, à renouveler de manière plus régulière ? (IIIII)
+* Laurent travail sur Angular
+* Travail sur l'éditeur mergé (III)
+* Nouvelle version de MEF
+
+**À améliorer**
+
+* Faire attention à ne pas utiliser des méthodes différentes, mais réfléchir à des méthodes plus génériques (exemple: les exports)
+* Attention à l'attribution des points au grooming, grosses US sous-évaluées (III), risque de décalage
+* Les instructions de migration : proposition de mettre un alembic qui print même s'il ne fait pas le travail. Car l'info disparaît facilement si elle est seulement dans le PR. --> Décision: à discuter en séance développeurs
+* Pas bien réussi à équilibrer les tâches (BAA, ZUB [à cause de l'éditeur])
+* Proposition faire une pause dans les sprints pour pouvoir avancer sur des choses hors-sprints (ex: tests sur l'UI, tâches externes, petites issues faciles mais jamais priorisées, veille et documentation, faire baisser la pression) --> Décision: pas de pauses, mais ne pas hésiter à organiser son temps aussi selon ses propres priorités, prendres des petites issues si besoin de se changer les idées (même non-priorisées), discuter avec le PO en cas de grosses tâches qu'on estime nécessaires
+* Ne pas oublier de faire du code review (II)
+
+**Plan d'action - mesures à prendre**
+
+* Réduire les sprints à 4 semaines max (adapter les points selon absences etc)
+* Ne pas trop mettre de pression que sur les items priorisés, laisser une partie du temps pour des tâches externes
+* Ne pas oublier le code review
+
+### SONAR
+
+**Bien**
+
+* URN phase 1, bonne collaboration ZUB et BAA
+
+**À améliorer**
+
+* /
+
+**Plan d'action - mesures à prendre**
+
+* /
+
 ## Sprint 55 (5-31 mai 2022)
 
 **Horaire**: 2022-05-31, 14:00
