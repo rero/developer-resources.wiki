@@ -2,7 +2,7 @@
 
 **Horaire :** 2022-07-18, 10h30
 
-**Lieu :** Zoom: 
+**Lieu :** Zoom: https://us02web.zoom.us/j/88034566804?pwd=dklSMEtxREVHYisvbFBNQUJJcW5wZz09 (Code secret : 972909)
 
 **Timebox :** 2h max
 
