@@ -12,16 +12,15 @@
 - `v1.11.0` (mai 2022)
   - **Démo** [Indexation des item local fields et temporary circulation category](https://github.com/rero/rero-ils/issues/2211) (@zannkukai)
   - **Démo** [At desk notification](https://github.com/rero/rero-ils/issues/2695) (@zannkukai)
-  - **Démo** Mise à jour du canal de communication et notifications [1580](https://github.com/rero/rero-ils/issues/1580) et [2313](https://github.com/rero/rero-ils/issues/2313) (@BadrAly)
   - **Démo** [Extend all lines in patron account](https://github.com/rero/rero-ils/issues/2839) (@zannkukai)
+  - **Démo** Mise à jour du canal de communication et notifications [1580](https://github.com/rero/rero-ils/issues/1580) et [2313](https://github.com/rero/rero-ils/issues/2313) (@BadrAly)
   - **Démo** ISBN duplicate check [2407](https://github.com/rero/rero-ils/issues/2407) et [1893](https://github.com/rero/rero-ils/issues/1893) (@PascalRepond)
   - **Démo** [ILL request, lieu de retrait par défaut](https://github.com/rero/rero-ils/issues/2772) (@PascalRepond)
 - `v1.12.0` (juillet 2022)
   - **Démo** [Export RIS](https://github.com/rero/rero-ils/issues/2780) (@lauren-d)
   - **Démo** Recherches par ISBN et ISSN [2446](https://github.com/rero/rero-ils/issues/2446) et [2783](https://github.com/rero/rero-ils/issues/2783) (@zannkukai)
   - **Démo** [Display due date at checkin](https://github.com/rero/rero-ils/issues/2637) (@vgranata)
-  - **Démo** [Affiliation des ebooks](https://github.com/rero/rero-ils/issues/2902) (@PascalRepond)
-  - **Démo** [Nouvelle version de l'éditeur, et optimisation](https://github.com/rero/rero-ils/issues/2766) (@PascalRepond ou @jma ?)
+  - **Démo** [Nouvelle version de l'éditeur, et optimisation](https://github.com/rero/rero-ils/issues/2766) (@PascalRepond et @jma ?)
   - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762) (@PascalRepond)
 
 ---
