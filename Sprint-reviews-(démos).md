@@ -20,8 +20,6 @@
   - **Démo** [nested identifiedBy](https://github.com/rero/rero-ils/pull/2909)
   - **Démo** [Filtre des demandes par localisation](https://github.com/rero/rero-ils/issues/2923)
   - **Démo** [Informations manquantes dans les templates de commande](https://github.com/rero/rero-ils/issues/2647)
-- @BadrAly
-  - **Démo** Mise à jour du canal de communication et notifications [1580](https://github.com/rero/rero-ils/issues/1580) et [2313](https://github.com/rero/rero-ils/issues/2313)
 - @vgranata
   - **Démo** [Entering a patron barcode doesn't work when the checkin form contains one or more lines](https://github.com/rero/rero-ils/issues/2735)
   - **Démo** [Display due date at checkin](https://github.com/rero/rero-ils/issues/2637)
@@ -36,6 +34,7 @@
 - @PascalRepond
   - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762) (@PascalRepond)
   - **Mention** [ProvisionActivity dates 9999](https://github.com/rero/rero-ils/issues/2948) (@PascalRepond)
+  - **Mention** [Mise à jour du canal de communication et notifications](https://github.com/rero/rero-ils/pull/2889)
 - Questions, discussion (tous)
 
 ---
