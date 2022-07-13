@@ -24,7 +24,7 @@
   - **Démo** [Entering a patron barcode doesn't work when the checkin form contains one or more lines](https://github.com/rero/rero-ils/issues/2735)
   - **Démo** [Display due date at checkin](https://github.com/rero/rero-ils/issues/2637)
 - @Garfield-fr
-  - **Démo** [ILL request, lieu de retrait par défaut](https://github.com/rero/rero-ils/issues/2772) (@Garfield-fr)
+  - **Démo** [ILL request, lieu de retrait par défaut](https://github.com/rero/rero-ils/issues/2772)
   - **Démo** [icônes mobile](https://github.com/rero/rero-ils/issues/2733)
   - **Mention** [Erreur 400](https://github.com/rero/rero-ils/issues/2705) 
 - @pronguen
@@ -32,8 +32,8 @@
   - **Démo** [ebooks affiliations](https://github.com/rero/rero-ils/issues/2902)
   - **Démo** [ISBN duplicate check, recherche par identifiant](https://github.com/rero/rero-ils/issues/2407)
 - @PascalRepond
-  - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762) (@PascalRepond)
-  - **Mention** [ProvisionActivity dates 9999](https://github.com/rero/rero-ils/issues/2948) (@PascalRepond)
+  - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762)
+  - **Mention** [ProvisionActivity dates 9999](https://github.com/rero/rero-ils/issues/2948)
   - **Mention** [Mise à jour du canal de communication et notifications](https://github.com/rero/rero-ils/pull/2889)
 - Questions, discussion (tous)
 
