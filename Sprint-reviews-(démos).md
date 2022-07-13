@@ -36,6 +36,7 @@
 - @PascalRepond
   - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762) (@PascalRepond)
   - **Mention** [ProvisionActivity dates 9999](https://github.com/rero/rero-ils/issues/2948) (@PascalRepond)
+- Questions, discussion (tous)
 
 ---
 
