@@ -1,6 +1,6 @@
 ## Sprint 54-55 (`v1.11.0` et `v1.12.0`)
 
-**Horaire :** 2022-07-18, 10h30
+**Horaire :** 2022-07-20, 10h30
 
 **Lieu :** Zoom: https://us02web.zoom.us/j/88034566804?pwd=dklSMEtxREVHYisvbFBNQUJJcW5wZz09 (Code secret : 972909)
 
