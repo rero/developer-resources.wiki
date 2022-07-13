@@ -9,14 +9,18 @@
 **Objectifs :** Présenter les nouveautés du système aux utilisateur·trice·s.
 
 - Accueil et intro (@PascalRepond)
-- `v1.11.0` (mai 2022)
+- @zannkukai
   - **Démo** [Indexation des item local fields et temporary circulation category](https://github.com/rero/rero-ils/issues/2211) (@zannkukai)
   - **Démo** [At desk notification](https://github.com/rero/rero-ils/issues/2695) (@zannkukai)
   - **Démo** [Extend all lines in patron account](https://github.com/rero/rero-ils/issues/2839) (@zannkukai)
+  - **Démo** nested identifiedBy [2909](https://github.com/rero/rero-ils/pull/2909)
+- @BadrAly
   - **Démo** Mise à jour du canal de communication et notifications [1580](https://github.com/rero/rero-ils/issues/1580) et [2313](https://github.com/rero/rero-ils/issues/2313) (@BadrAly)
+- @vgranata
   - **Démo** [Entering a patron barcode doesn't work when the checkin form contains one or more lines](https://github.com/rero/rero-ils/issues/2735) (@vgranata)
+- @pronguen
   - **Démo** [Indexation des identifants GND et IdRef](https://github.com/rero/rero-ils/issues/1547) (@pronguen)
-  - **Démo** ISBN duplicate check [2407](https://github.com/rero/rero-ils/issues/2407) et [1893](https://github.com/rero/rero-ils/issues/1893) (@PascalRepond)
+  - **Démo** ISBN duplicate check [2407](https://github.com/rero/rero-ils/issues/2407) (@PascalRepond)
   - **Démo** [ILL request, lieu de retrait par défaut](https://github.com/rero/rero-ils/issues/2772) (@PascalRepond)
 - `v1.12.0` (juillet 2022)
   - **Démo** [Export RIS](https://github.com/rero/rero-ils/issues/2780) (@lauren-d)
