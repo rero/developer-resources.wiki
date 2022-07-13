@@ -9,31 +9,33 @@
 **Objectifs :** Présenter les nouveautés du système aux utilisateur·trice·s.
 
 - Accueil et intro (@PascalRepond)
+- @jma
+  - **Démo** [Nouvelle version de l'éditeur, et optimisation](https://github.com/rero/rero-ils/issues/2766)
+- @Lauren-d
+  - **Démo** [Export RIS](https://github.com/rero/rero-ils/issues/2780)
 - @zannkukai
-  - **Démo** [Indexation des item local fields et temporary circulation category](https://github.com/rero/rero-ils/issues/2211) (@zannkukai)
-  - **Démo** [At desk notification](https://github.com/rero/rero-ils/issues/2695) (@zannkukai)
-  - **Démo** [Extend all lines in patron account](https://github.com/rero/rero-ils/issues/2839) (@zannkukai)
-  - **Démo** nested identifiedBy [2909](https://github.com/rero/rero-ils/pull/2909)
+  - **Démo** [Indexation des item local fields et temporary circulation category](https://github.com/rero/rero-ils/issues/2211)
+  - **Démo** [At desk notification](https://github.com/rero/rero-ils/issues/2695)
+  - **Démo** [Extend all lines in patron account](https://github.com/rero/rero-ils/issues/2839)
+  - **Démo** [nested identifiedBy](https://github.com/rero/rero-ils/pull/2909)
+  - **Démo** [Filtre des demandes par localisation](https://github.com/rero/rero-ils/issues/2923)
+  - **Démo** [Informations manquantes dans les templates de commande](https://github.com/rero/rero-ils/issues/2647)
 - @BadrAly
-  - **Démo** Mise à jour du canal de communication et notifications [1580](https://github.com/rero/rero-ils/issues/1580) et [2313](https://github.com/rero/rero-ils/issues/2313) (@BadrAly)
+  - **Démo** Mise à jour du canal de communication et notifications [1580](https://github.com/rero/rero-ils/issues/1580) et [2313](https://github.com/rero/rero-ils/issues/2313)
 - @vgranata
-  - **Démo** [Entering a patron barcode doesn't work when the checkin form contains one or more lines](https://github.com/rero/rero-ils/issues/2735) (@vgranata)
+  - **Démo** [Entering a patron barcode doesn't work when the checkin form contains one or more lines](https://github.com/rero/rero-ils/issues/2735)
+  - **Démo** [Display due date at checkin](https://github.com/rero/rero-ils/issues/2637)
+- @Garfield-fr
+  - **Démo** [ILL request, lieu de retrait par défaut](https://github.com/rero/rero-ils/issues/2772) (@Garfield-fr)
+  - **Démo** [icônes mobile](https://github.com/rero/rero-ils/issues/2733)
+  - **Mention** [Erreur 400](https://github.com/rero/rero-ils/issues/2705) 
 - @pronguen
-  - **Démo** [Indexation des identifants GND et IdRef](https://github.com/rero/rero-ils/issues/1547) (@pronguen)
-  - **Démo** ISBN duplicate check [2407](https://github.com/rero/rero-ils/issues/2407) (@PascalRepond)
-  - **Démo** [ILL request, lieu de retrait par défaut](https://github.com/rero/rero-ils/issues/2772) (@PascalRepond)
-- `v1.12.0` (juillet 2022)
-  - **Démo** [Export RIS](https://github.com/rero/rero-ils/issues/2780) (@lauren-d)
-  - **Démo** Recherches par ISBN et ISSN [2446](https://github.com/rero/rero-ils/issues/2446) et [2783](https://github.com/rero/rero-ils/issues/2783) (@zannkukai)
-  - **Démo** [Filtre des demandes par localisation](https://github.com/rero/rero-ils/issues/2923) (@zannkukai)
-  - **Démo** [Informations manquantes dans les templates de commande](https://github.com/rero/rero-ils/issues/2647) (@zannkukai)
-  - **Démo** [ebooks affiliations](https://github.com/rero/rero-ils/issues/2902) (@pronguen)
-  - **Démo** [Display due date at checkin](https://github.com/rero/rero-ils/issues/2637) (@vgranata)
-  - **Démo** [Nouvelle version de l'éditeur, et optimisation](https://github.com/rero/rero-ils/issues/2766) (@PascalRepond et @jma ?)
+  - **Démo** [Indexation des identifants GND et IdRef](https://github.com/rero/rero-ils/issues/1547)
+  - **Démo** [ebooks affiliations](https://github.com/rero/rero-ils/issues/2902)
+  - **Démo** [ISBN duplicate check, recherche par identifiant](https://github.com/rero/rero-ils/issues/2407)
+- @PascalRepond
   - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762) (@PascalRepond)
-  - **Démo** [icônes mobile](https://github.com/rero/rero-ils/issues/2733) (@PascalRepond)
   - **Mention** [ProvisionActivity dates 9999](https://github.com/rero/rero-ils/issues/2948) (@PascalRepond)
-  - **Mention** [Erreur 400](https://github.com/rero/rero-ils/issues/2705) (@PascalRepond)
 
 ---
 
