@@ -11,8 +11,6 @@
 - Accueil et intro (@PascalRepond)
 - @jma
   - **Démo** [Nouvelle version de l'éditeur, et optimisation](https://github.com/rero/rero-ils/issues/2766)
-- @Lauren-d
-  - **Démo** [Export RIS](https://github.com/rero/rero-ils/issues/2780)
 - @zannkukai
   - **Démo** [Indexation des item local fields et temporary circulation category](https://github.com/rero/rero-ils/issues/2211)
   - **Démo** [At desk notification](https://github.com/rero/rero-ils/issues/2695)
@@ -31,6 +29,7 @@
   - **Démo** [Indexation des identifants GND et IdRef](https://github.com/rero/rero-ils/issues/1547)
   - **Démo** [ebooks affiliations](https://github.com/rero/rero-ils/issues/2902)
   - **Démo** [ISBN duplicate check, recherche par identifiant](https://github.com/rero/rero-ils/issues/2407)
+  - **Démo** [Export RIS](https://github.com/rero/rero-ils/issues/2780)
 - @PascalRepond
   - **Démo** [Instances de test](https://github.com/rero/rero-ils/issues/2762)
   - **Mention** [ProvisionActivity dates 9999](https://github.com/rero/rero-ils/issues/2948)
