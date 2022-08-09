@@ -13,29 +13,59 @@ prochain sprint
 
 **Bien**
 
-* 
+* Bonne transmission des tâches et des US pendant les vacances (IIIII)
+* Release 1.12.0 (III)
+* Démo (IIII)
+* Avancement sur l'US des permissions (II)
+* Toujours bien de faire des paires (II)
+* REP fait des pull requests
+* Bonne ambiance entre développeurs et avec le côté métier
 
 **À améliorer**
 
-* 
+* US qui trainent pas mal (constatation) (I), peut-être splitter les grosses US
+* JMA: beaucoup de switch de tâches et de travail sur des tâches hors-sprint
+* Code reviews à améliorer, aller plus vite (II) et être plus attentifs (II)
+* Tester les refactorings aussi, car ça peut ajouter des bugs (I)
+* Attention à écrire des tests unitaires assez robustes
+* Sprint trop long
+* Attendre les reviews/corrections avant de déployer pour tests (II)
+* Attendre que le PR soit prêt (pas en draft) et que les tests passent avant d'appeler à reviews ; ne pas demander plus de 2 reviews sur un PR en général (II)
+* Faire des apéros après les releases (IIII)
+* MEF à améliorer (II), désactivation pendant les vacances de Peter
+* Beaucoup de branches sur le projet, à supprimer (I)
+* PR dependabots polluent les projets (I)
+* Trop grande concentration des compétences sur MEF (Peter), sur les diagnostics compliqués
+* Montrer les visages pendant les démos
+* Documenter les conclusions et décisions prises à la rétro
 
 **Plan d'action - mesures à prendre**
 
-* 
+* Essayer d'être plus réactifs sur les reviews
+* Prospecter les outils qui peuvent aider au code reviews
+* Écrire des tests pour chaque PR
+* Nettoyer les projets
+* Apéro !
 
 ### SONAR
 
 **Bien**
 
-* 
+* Intégration de Valeria au projet (IIII)
+* Solution pour les login Switch EDU-ID
+* Travail sur ng-core = travail pour SONAR aussi
+* PR de REP
+* Issues sur l'éditeur
 
 **À améliorer**
 
-* 
+* ZUB: pas assez travaillé sur SONAR, difficile à switcher car pas la même logique que dans ILS (I)
+* Partage de connaissance et documentation (I)
+* PR qui traîne (invenio-records-resource)
 
 **Plan d'action - mesures à prendre**
 
-* 
+* Re-déployer avec ng-core
 
 ## Sprint 56 (1-28 juin 2022)
 
