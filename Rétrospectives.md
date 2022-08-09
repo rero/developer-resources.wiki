@@ -1,3 +1,42 @@
+## Sprint 57 (29 juin-9 août 2022)
+
+**Horaire**: 2022-08-09, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus, 
+définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être 
+amélioré ; Prendre des mesures directes pour adapter les processus dans le 
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* 
+
+**À améliorer**
+
+* 
+
+**Plan d'action - mesures à prendre**
+
+* 
+
+### SONAR
+
+**Bien**
+
+* 
+
+**À améliorer**
+
+* 
+
+**Plan d'action - mesures à prendre**
+
+* 
+
 ## Sprint 56 (1-28 juin 2022)
 
 **Horaire**: 2022-06-28, 14:00
