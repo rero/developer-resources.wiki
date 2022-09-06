@@ -1,3 +1,61 @@
+## Sprint 58 (10 août-6 septembre 2022)
+
+**Horaire**: 2022-09-06, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus,
+définitions) ; Identifier ce qui se passe bien ainsi que ce qui pourrait être
+amélioré ; Prendre des mesures directes pour adapter les processus dans le
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* Merging des facettes (IIII)
+* Gros avancement sur les permissions + MEF (III)
+* Merge de la sérialisation + lien avec "rero-invenio-base" (II)
+* Merge de la vue des loans
+* Prise du temps nécessaire pour trouver des solutions solides et pérennes (Permission & MEF) (merci @jma) (IIII)
+* Release avec beaucoup de nouveautés visibles
+* Vacances
+* Améliorations de l'éditeur, stabilisation, la plupart des bugs restants sont liés à la librairie utilisée
+* Renaud qui a commencé à review sur MEF
+
+**À améliorer**
+
+* (x100) Départs (IIIIIII)
+* (ZAN) Un peu l'impression d'avoir à faire les permissions tout seul (mais congés, + départ d'Aly, charge de travail ; je comprend la situation)
+* L'US des permissions est énorme et relativement vague (cfr "il faut adapter l'UI en conséquence"). J'ai l'impression que les US sont moins étudiées avant de les prendre dans un sprint. On doit souvent revenir vers le PO pour bcp d'éclaircicement et correction.
+* Peu ou plus d'évolution coté UI (répartition backend <> UI est-elle adéquate).
+* Processus de release (lent) (II)
+* Continuer d'améliorer la réactivité sur les reviews, MEF, ebooks, sonar (II)
+* Vu le manque de devs, peut-être revoir les règles de merge (1 seul review ?) ou alors il faut des review plus rapide.
+* Lenteur de la résolution des dépendances flottantes ('poetry lock' = 3800sec) sur le backend.
+    * Poetry télécharge les dépendances donc ça peut ralentir
+
+**Plan d'action - mesures à prendre**
+
+* Amélioration de la réactivité sur les reviews
+* Améliorer la vitesse du processus de release
+
+### SONAR
+
+**Bien**
+
+* Release conséquente
+* Sitemap + nouvel éditeur sur SONAR
+* Début du travail de Valeria sur les URN (III)
+
+**À améliorer**
+
+* Peu de mouvement
+
+**Plan d'action - mesures à prendre**
+
+* -
+
 ## Sprint 57 (29 juin-9 août 2022)
 
 **Horaire**: 2022-08-09, 14:00
