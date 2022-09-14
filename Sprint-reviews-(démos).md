@@ -3,7 +3,7 @@
 
 **Horaire :** 2022-09-19, 10h30
 
-**Lieu :** Zoom: à venir
+**Lieu :** Zoom:  https://us02web.zoom.us/j/88403941727?pwd=N0Y2bzVPdUpZc01BYnlPZVFKV2haUT09
 
 **Timebox :** 2h max
 
