@@ -1,3 +1,43 @@
+
+## Sprint 58 (`v1.13.0`)
+
+**Horaire :** 2022-09-19, 10h30
+
+**Lieu :** Zoom: à venir
+
+**Timebox :** 2h max
+
+**Objectifs :** Présenter les nouveautés du système aux utilisateur·trice·s.
+
+- Accueil et intro (@PascalRepond)
+- @vgranata:
+    - **Démo** [Facettes](https://github.com/rero/rero-ils/issues/2763)
+- @Lauren-d
+    - **Démo** [Export acquisitions](https://github.com/rero/rero-ils/issues/2899)
+    - **Mention** [SIP2 without email](https://github.com/rero/rero-ils/issues/2987)
+- @zannkukai
+    - **Démo** [Loans brief view](https://github.com/rero/rero-ils/issues/2903)
+- @Garfield-fr
+    - **Démo** [Global ILL button](https://github.com/rero/rero-ils/issues/2950)
+    - **Démo** [Holdings request improve UX](https://github.com/rero/rero-ils/issues/2943)
+- @PascalRepond
+    - **Démo** [Acquisition date quick access](https://github.com/rero/rero-ils/issues/3032)
+    - **Démo** Improve help module
+- @pronguen
+    - **Démo** (Inventory list improvements)[https://github.com/rero/rero-ils/issues/2704] & https://github.com/rero/rero-ils/issues/2793
+    - **Mention** [Subtype "projected image" "pictorial book"](https://github.com/rero/rero-ils/issues/2884)
+- @jma
+    - **Mention** [The title parts Number and Names should be displayed in the order of the editor](https://github.com/rero/rero-ils/issues/3050)
+    - **Démo** [Correct the handling of alternate graphics in Title proper fields (display and indexing)](https://github.com/rero/rero-ils/issues/2591)
+    - **Démo** [Only one mainTitle is indexed in a partOf document field](https://github.com/rero/rero-ils/issues/2730)
+    - **Mention** [Search containing character "&" not consistent](https://github.com/rero/rero-ils/issues/2972)
+    - **Mention** [Some sub-fields should be indexed so that expert searches can target them](https://github.com/rero/rero-ils/issues/3027)
+    - **Mention** [Wrong display of the Variant Title's Part name](https://github.com/rero/rero-ils/issues/2906)
+    - **Mention** [Only one mainTitle is indexed in a partOf document field](https://github.com/rero/rero-ils/issues/2730)
+- Questions, discussion (tous)
+
+---
+
 ## Sprint 54-55 (`v1.11.0` et `v1.12.0`)
 
 **Horaire :** 2022-07-20, 10h30
