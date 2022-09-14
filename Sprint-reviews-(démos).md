@@ -24,7 +24,7 @@
     - **Démo** [Acquisition date quick access](https://github.com/rero/rero-ils/issues/3032)
     - **Démo** Improve help module
 - @pronguen
-    - **Démo** (Inventory list improvements)[https://github.com/rero/rero-ils/issues/2704] & https://github.com/rero/rero-ils/issues/2793
+    - **Démo** [Inventory list improvements](https://github.com/rero/rero-ils/issues/2704) & [#2793](https://github.com/rero/rero-ils/issues/2793)
     - **Mention** [Subtype "projected image" "pictorial book"](https://github.com/rero/rero-ils/issues/2884)
 - @jma
     - **Mention** [The title parts Number and Names should be displayed in the order of the editor](https://github.com/rero/rero-ils/issues/3050)
