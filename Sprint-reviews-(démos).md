@@ -33,7 +33,6 @@
     - **Mention** [Search containing character "&" not consistent](https://github.com/rero/rero-ils/issues/2972)
     - **Mention** [Some sub-fields should be indexed so that expert searches can target them](https://github.com/rero/rero-ils/issues/3027)
     - **Mention** [Wrong display of the Variant Title's Part name](https://github.com/rero/rero-ils/issues/2906)
-    - **Mention** [Only one mainTitle is indexed in a partOf document field](https://github.com/rero/rero-ils/issues/2730)
 - Questions, discussion (tous)
 
 ---
