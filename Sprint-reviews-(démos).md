@@ -10,6 +10,13 @@
 **Objectifs :** Présenter les nouveautés du système aux utilisateur·trice·s.
 
 - Accueil et intro (@PascalRepond)
+- @jma
+    - **Mention** [The title parts Number and Names should be displayed in the order of the editor](https://github.com/rero/rero-ils/issues/3050)
+    - **Démo** [Correct the handling of alternate graphics in Title proper fields (display and indexing)](https://github.com/rero/rero-ils/issues/2591)
+    - **Démo** [Only one mainTitle is indexed in a partOf document field](https://github.com/rero/rero-ils/issues/2730)
+    - **Mention** [Search containing character "&" not consistent](https://github.com/rero/rero-ils/issues/2972)
+    - **Mention** [Some sub-fields should be indexed so that expert searches can target them](https://github.com/rero/rero-ils/issues/3027)
+    - **Mention** [Wrong display of the Variant Title's Part name](https://github.com/rero/rero-ils/issues/2906)
 - @vgranata:
     - **Démo** [Facettes](https://github.com/rero/rero-ils/issues/2763)
 - @Lauren-d
@@ -26,13 +33,6 @@
 - @pronguen
     - **Démo** [Inventory list improvements](https://github.com/rero/rero-ils/issues/2704) & [#2793](https://github.com/rero/rero-ils/issues/2793)
     - **Mention** [Subtype "projected image" "pictorial book"](https://github.com/rero/rero-ils/issues/2884)
-- @jma
-    - **Mention** [The title parts Number and Names should be displayed in the order of the editor](https://github.com/rero/rero-ils/issues/3050)
-    - **Démo** [Correct the handling of alternate graphics in Title proper fields (display and indexing)](https://github.com/rero/rero-ils/issues/2591)
-    - **Démo** [Only one mainTitle is indexed in a partOf document field](https://github.com/rero/rero-ils/issues/2730)
-    - **Mention** [Search containing character "&" not consistent](https://github.com/rero/rero-ils/issues/2972)
-    - **Mention** [Some sub-fields should be indexed so that expert searches can target them](https://github.com/rero/rero-ils/issues/3027)
-    - **Mention** [Wrong display of the Variant Title's Part name](https://github.com/rero/rero-ils/issues/2906)
 - Questions, discussion (tous)
 
 ---
