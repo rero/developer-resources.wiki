@@ -13,15 +13,38 @@ prochain sprint
 
 **Bien**
 
-* 
+* La démo a bien été perçue (III)
+* UCL: Pleins de formations (Angular, docker). Le formateur a trouvé que notre application angular est bien (II).
+* Le rollover a bien avancé. A tester sur des données de production (II).
+* On a fait une release (II).
+* Johnny a pu commencer sur la synchro de MEF/ILS.
+* Le projet continu d'évoluer et c'est bon pour le moral (II).
 
 **À améliorer**
 
-* 
+* Passer passablement de temps en formation (UCL). Très bien pour apprendre des choses, mais moins pour l'évolution du sprint.
+* MEF: problème avec les données, mais non visible directement.
+* MEF: Prendre le temps de faire les mises à jour entre ILS et MEF (pas vraiment de synchro automatique).
+* Intervention sur plusieurs choses en même temps (Firewall, mise à jour, etc…) (II).
+* La démo a été faite un peu dans l'urgence. La date a été fixé sur un jour férié pour certains clients. Mettre plus de jours pour la planification. (II)
+* Quand on a fait la release, on a trouvé des bugs par après.
+* Monter la version d'Angular 14 ou 15 (contrôler les packages compatibles).
+* Problème avec les dépendances. Beaucoup de temps lorsqu'on met à jour. Voir s'il y a une solution pour améliorer la chose.
+* Release: Elle a couté du temps. La grosse nouveauté sur les facettes n'a pas été assez bien testés lors de la RC.
+* Quick Fix: Ne pas déployer en pleine production.
+* Améliorer le monitoring du SIP2.
+* Pas d'alertes sur les snapshots/backup ne sont pas effectués.
+* La US des stats n'a pas été prise par manque de temps.
+* Pas assez de temps pour traiter les RT.
+* Discuter de la répartition sur les différents projets (Sonar, ILS, etc…).
+* Réorganiser le travail par manque de personnels.
+* Les erreurs Sentry ne sont pas prises en compte (par manque de temps).
+* Les bugs font parties de la présentation de la Release. Ils peuvent être remontés par les clients et éventuellement par les gens qui présentes les parties de la démo.
+* Un peu seul sur la correction des bugs découvert sur la version 13.0.
 
 **Plan d'action - mesures à prendre**
 
-* 
+* Elena: Comment intégrer les éléments des demandes des futurs clients dans le sprint ?
 
 ### SONAR
 
