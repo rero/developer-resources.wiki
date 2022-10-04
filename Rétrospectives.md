@@ -15,7 +15,7 @@ prochain sprint
 
 * 
 
-** À améliorer**
+**À améliorer**
 
 * 
 
@@ -39,7 +39,7 @@ prochain sprint
 * -
 
 
-## Sprint 58 (10 août- 6 septembre 2022)
+## Sprint 58 (10 août - 6 septembre 2022)
 
 **Horaire**: 2022-09-06, 14:00
 
