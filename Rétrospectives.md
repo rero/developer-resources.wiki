@@ -1,4 +1,45 @@
-## Sprint 58 (10 août-6 septembre 2022)
+## Sprint 59 (7 septembre - 4 octobre 2022)
+
+**Horaire**: 2022-10-04, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus,
+définitions); Identifier ce qui se passe bien ainsi que ce qui pourrait être
+amélioré; Prendre des mesures directes pour adapter les processus dans le
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* 
+
+** À améliorer**
+
+* 
+
+**Plan d'action - mesures à prendre**
+
+* Amélioration de la réactivité sur les reviews
+* Améliorer la vitesse du processus de release
+
+### SONAR
+
+**Bien**
+
+* 
+
+**À améliorer**
+
+* 
+
+**Plan d'action - mesures à prendre**
+
+* -
+
+
+## Sprint 58 (10 août- 6 septembre 2022)
 
 **Horaire**: 2022-09-06, 14:00
 
