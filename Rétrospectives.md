@@ -50,15 +50,19 @@ prochain sprint
 
 **Bien**
 
-* 
+* Valeria: Est contente de travailler sur SONAR.
+* Issues: Pensait que ça allait se résoudre plus rapidement, mais plusieurs problèmes sont subvenu.
+* Une release (qui contient plusieurs sprints) (II).
+* La première réunion du Users Group.
 
 **À améliorer**
 
-* 
+* Les points des issues sont souvent sous évaluées. Mentionner que l'on prend plus de temps lors du daily. (II).
+
 
 **Plan d'action - mesures à prendre**
 
-* -
+* 
 
 
 ## Sprint 58 (10 août - 6 septembre 2022)
