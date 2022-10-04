@@ -21,8 +21,7 @@ prochain sprint
 
 **Plan d'action - mesures à prendre**
 
-* Amélioration de la réactivité sur les reviews
-* Améliorer la vitesse du processus de release
+* 
 
 ### SONAR
 
