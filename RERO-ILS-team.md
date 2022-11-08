@@ -6,11 +6,11 @@ Pascal Repond
 
 ## 🧑‍💼 Product Owner
 
-Nicolas Prongué
+-
 
 ## 👩‍💻👨‍💻 Devs
 
-Aly Badr, Bertrand Zuchuat, Johnny Mariéthoz, Laurent Dubois, Peter Weber, Renaud Michotte, Valeria Granata
+Bertrand Zuchuat, Johnny Mariéthoz, Laurent Dubois, Peter Weber, Renaud Michotte, Valeria Granata
 
 # Parties prenantes externes
 
