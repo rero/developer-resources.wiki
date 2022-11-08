@@ -1,3 +1,40 @@
+## Sprint 60 (5 octobre - 8 novembre 2022)
+
+**Horaire**: 2022-11-08, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus,
+définitions); Identifier ce qui se passe bien ainsi que ce qui pourrait être
+amélioré; Prendre des mesures directes pour adapter les processus dans le
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* Passage à Angular 14 (IIIIII)
+* Permissions, statistiques et rollover (grosses US) arrivent à terme (IIII)
+* Pairing entre ZUB et ZAN a bien fonctionné sur les permissions (II)
+* MEF arrive aussi à terme (nuancé par JMA)
+
+**À améliorer**
+
+* Pas mal de grosses US en simultané (III)
+* Passer d'une US-branche à l'autre est compliqué quand on travaille sur plusieurs US
+* De plus en plus de problèmes avec les virgules flottantes (dans Sentry + dans rollover)
+* Difficultés avec les versions de node (quelle version utiliser ? à documenter ?)
+* Peter: plus assez de temps pour faire des PR, beaucoup de RT
+* MEF: quantité de données = beaucoup de temps machine car relancer le processing à chaque découverte de nouveau problème
+* MEF: développement pas self-contained, besoin de services externes = pas de maîtrise, ajout de complexité
+* Beaucoup de réunions internes à RERO+ (II)
+* Retards aux daily
+
+**Plan d'action - mesures à prendre**
+
+* Déplacement des daily à 10h
+* Documenter les versions de node qui fonctionnent
+
 ## Sprint 59 (7 septembre - 4 octobre 2022)
 
 **Horaire**: 2022-10-04, 14:00
