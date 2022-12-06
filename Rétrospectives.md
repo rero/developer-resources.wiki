@@ -1,3 +1,43 @@
+## Sprint 61 (9 novembre - 6 décembre 2022)
+
+**Horaire**: 2022-12-06, 14:00
+
+**Time Box**: 1h30 max RERO ILS / 30min max SONAR
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus,
+définitions); Identifier ce qui se passe bien ainsi que ce qui pourrait être
+amélioré; Prendre des mesures directes pour adapter les processus dans le
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* Amélioration de la couverture des tests sur les projets Angular
+* Rollover (+IIII)
+* Synchro RERO ILS MEF pris par Johnny pour épauler Peter (+II)
+* Fees brief view terminé (+I)
+* Premiers tests des permissions moins pires que prévus
+* Daily à 10h (+II)
+* Pascal a pu faire du dev et des paires (+I)
+* Arrivée d'Ewa
+
+**À améliorer**
+
+* Beaucoup de très grosses US en cours (stats, corrections MEF, synchro, permissions) (+I)
+* Beaucoup de corrections sur MEF
+* Statistiques plus long que prévu (+I)
+* Processus de la prochaine release avec les vacances qui arrivent fait douter + migrations (+I)
+* Grosse demande sur la synchro MEF mais pas de retours sur les tests de la part des utilisateurs
+* Dépendances à des serveurs externes : solutions très coûteuses, tests très difficiles
+* Départ de Nicolas (+IIIII)
+* Penser à rendre les composants graphiques plus customisables (cf. utiliser prime-ng lib)
+
+**Plan d'action - mesures à prendre**
+
+* Eviter de prendre plusieurs grosses US dans un sprint
+* Penser à rendre les composants graphiques plus customisables (cf. utiliser prime-ng lib)
+
 ## Sprint 60 (5 octobre - 8 novembre 2022)
 
 **Horaire**: 2022-11-08, 14:00
