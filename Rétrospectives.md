@@ -1,3 +1,37 @@
+## Sprint 62 (7-21 décembre 2022)
+
+**Horaire**: 2022-12-21, 10:00
+
+**Time Box**: 1h30 max RERO ILS
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus,
+définitions); Identifier ce qui se passe bien ainsi que ce qui pourrait être
+amélioré; Prendre des mesures directes pour adapter les processus dans le
+prochain sprint
+
+### RERO ILS
+
+**Bien**
+
+* Préparation de la release, rollover, fees brief view (IIIII)
+* ZUB: paires pour faire du backend, manual fees
+* WEP: Content de l'avancement sur MEF et de la montée en compétences + paires
+* Arrivée d'Ewa
+
+**À améliorer**
+
+* Statistiques
+* Facile de se perdre dans l'organisation des sprints car on a des grosses US
+qui se chevauchent
+* Synchro MEF + stats : difficile de voir l'avancement et les livrables (grosses
+US complexes à identifier)
+* Moins de collaboration
+* Réfléchir au planning des releases l'année prochaine
+
+**Plan d'action - mesures à prendre**
+
+* Réfléchir au planning des releases l'année prochaine
+
 ## Sprint 61 (9 novembre - 6 décembre 2022)
 
 **Horaire**: 2022-12-06, 14:00
