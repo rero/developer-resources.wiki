@@ -9,6 +9,7 @@
 Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critères suivants :
 
 * Le code source est rédigé est poussé sur le serveur
+* Le code est accompagné de ses tests unitaires
 * Le code source a été *review*
 * Les tests sur Github Actions passent avec succès
 * Firefox et Chromium sont compatibles
