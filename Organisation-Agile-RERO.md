@@ -16,7 +16,7 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 * Les *acceptance criteria* (pour les *user stories*) sont remplis
 * La fonctionnalité a été testée en local (par le développeur) **(À confirmer)**
 * La fonctionnalité a été testée et approuvée sur l'instance `dev` (par le groupe PO)
-* Les traductions ont été faites **(à supprimer ?)**
+* Les traductions ont été faites **(à supprimer)**
 * Le code source a été mergé sur la branche `staging`
 
 ## Événements
