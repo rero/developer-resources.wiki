@@ -6,7 +6,7 @@ Pascal Repond
 
 ## 🧑‍💼 Product Owner
 
-Elena Grétillat-Baila
+Elena Gretillat-Baila
 
 ## 👩‍💻👨‍💻 Devs
 
