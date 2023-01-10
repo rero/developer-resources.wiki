@@ -6,7 +6,7 @@ Pascal Repond
 
 ## 🧑‍💼 Product Owner
 
--
+Elena Grétillat-Baila
 
 ## 👩‍💻👨‍💻 Devs
 
@@ -16,10 +16,6 @@ Bertrand Zuchuat, Johnny Mariéthoz, Laurent Dubois, Peter Weber, Renaud Michott
 
 ## Groupe PO
 
-*Ce groupe assiste le Product Owner et participe à la gestion et la priorisation du Product Backlog*
+*Ce groupe assiste la Product Owner et participe à la gestion et la priorisation du Product Backlog*
 
-Benoît Erken, Bertrand Zuchuat, Joëlle Dosimont, Mana Deweerdt, Pascal Repond, Thierry Clavel
-
-## User group
-
-Ce groupe est constitué de responsables des bibliothèques clientes avec lequel le Product Owner communique régulièrement.
+Benoît Erken, Bertrand Zuchuat, Joëlle Dosimont, Mana Deweerdt, Pascal Repond, Ewa Nieszkowska-Serlan
