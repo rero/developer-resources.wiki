@@ -51,6 +51,7 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 * Estimer les ressources à disposition pour le prochain sprint
 * Définir un sprint goal et le valider
 * Remplir le prochain Sprint Backlog avec des PBI
+* Estimer l'effort requis des PBI priorisés ([Scrum Poker](https://www.scrumpoker-online.org/fr/room/100211/scrum-poker))
 * Prendre l'engagement de terminer les PBI durant le sprint
 
 **Timebox :** 2h
@@ -78,8 +79,8 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 **Objectifs :**
 
 * Clarifier, préciser et adapter les spécifiations des PBI priorisés (discussion devs/PO)
+* S'assurer que les PBI soient "ready" pour l'intégration au prochain sprint.
 * Discuter et documenter la meilleure manière de réaliser techniquement les spécifications demandées
-* Estimer l'effort requis des PBI priorisés ([Scrum Poker](https://www.scrumpoker-online.org/fr/room/100211/scrum-poker))
 
 **Timebox :** 2h
 
@@ -93,13 +94,17 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Objectifs :**
 
+* Présenter et inspecter les incréments de valeur ajoutés pendant le sprint.
+* Discuter ce qui est considéré comme "Done" et ce qui ne l'est pas.
+* Discuter des points techniques qui se sont bien passés, ceux qui ont été plus compliqués durant le sprint.
+
 **Timebox :** 2h
 
 **Présences requises :** Groupe PO, Devs, SM
 
 **Présences facultatives :** Clients
 
-**Horaire :**
+**Horaire :** Le jour avant le planning, dernier jour du sprint (10h15)
 
 ### Sprint rétrospective
 
@@ -113,4 +118,4 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 
 **Présences requises :** PO, Devs, SM
 
-**Horaire :** Le jour avant le planning (14h00)
+**Horaire :** Le jour avant le planning, dernier jour du sprint(14h00)
