@@ -2,7 +2,7 @@
 
 ## Sprint 63 (11 janvier-7 février 2023)
 
-**Sprint goal :** Terminer les grandes fonctionnalités: MEF sync, IdRef RAMEAU, permissions
+**Sprint goal :** Terminer les grandes fonctionnalités: MEF sync, permissions
 
 **[Sprint Backlog](https://app.zenhub.com/workspaces/rero-ils-620b591efd7383001a42d654/board?repos=99689055,211087149&sprints=Z2lkOi8vcmFwdG9yL1NwcmludC83MDQ2NTk)**
 
