@@ -97,6 +97,7 @@ Un PBI est considéré comme terminé (done) lorsqu'il remplit tous les critère
 * Présenter et inspecter les incréments de valeur ajoutés pendant le sprint.
 * Discuter ce qui est considéré comme "Done" et ce qui ne l'est pas.
 * Discuter des points techniques qui se sont bien passés, ceux qui ont été plus compliqués durant le sprint.
+* Inspecter comment le sprint goal a été rempli.
 
 **Timebox :** 2h
 
