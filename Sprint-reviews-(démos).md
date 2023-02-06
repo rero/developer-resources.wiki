@@ -20,8 +20,8 @@
 - Specify for serial issues a delivery date different from the expected date https://github.com/rero/rero-ils/issues/2921 (@zannkukai)
 - Permissions https://github.com/rero/rero-ils/issues/2779 (@zannkukai)
 - Synchro MEF RERO ILS https://github.com/rero/rero-ils/issues/2849 (@jma & @rerowep)
-- Enhance login security https://github.com/rero/rero-ils/issues/3168 (@Garfield-fr)
-- Search items by current number of pending requests https://github.com/rero/rero-ils/issues/2708 (@Garfield-fr)
+- Enhance login security https://github.com/rero/rero-ils/issues/3168 (@PascalRepond)
+- Search items by current number of pending requests https://github.com/rero/rero-ils/issues/2708 (@PascalRepond)
 - Questions, discussion (tous)
 
 ---
