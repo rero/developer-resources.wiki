@@ -16,7 +16,7 @@
 **Plan :**
 
 - Intro (@PascalRepond)
-- Add additional fees manually : https://github.com/rero/rero-ils/issues/3143 (@Garfield-fr)
+- Add additional fees manually : https://github.com/rero/rero-ils/issues/3143 (@PascalRepond)
 - Specify for serial issues a delivery date different from the expected date https://github.com/rero/rero-ils/issues/2921 (@zannkukai)
 - Permissions https://github.com/rero/rero-ils/issues/2779 (@zannkukai)
 - Synchro MEF RERO ILS https://github.com/rero/rero-ils/issues/2849 (@jma & @rerowep)
