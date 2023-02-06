@@ -1,3 +1,30 @@
+## Sprints 63
+
+**Horaire :** 2023-02-07, 10h15
+
+**Lieu :** Zoom:  https://us02web.zoom.us/j/81895467064?pwd=bDhUVkZSY3R2TmZJanpkdWdEZHVuQT09 
+
+**Timebox :** 2h max
+
+**Objectifs :** 
+
+- Présenter et inspecter les incréments de valeur ajoutés pendant le sprint.
+- Discuter ce qui est considéré comme "Done" et ce qui ne l'est pas.
+- Discuter des points techniques qui se sont bien passés, ceux qui ont été plus compliqués durant le sprint.
+- Inspecter comment le sprint goal a été rempli.
+
+**Plan :**
+
+- Intro (@PascalRepond)
+- Add additional fees manually : https://github.com/rero/rero-ils/issues/3143 (@Garfield-fr)
+- Specify for serial issues a delivery date different from the expected date https://github.com/rero/rero-ils/issues/2921 (@zannkukai)
+- Permissions https://github.com/rero/rero-ils/issues/2779 (@zannkukai)
+- Synchro MEF RERO ILS https://github.com/rero/rero-ils/issues/2849 (@jma & @rerowep)
+- Enhance login security https://github.com/rero/rero-ils/issues/3168 (@Garfield-fr)
+- Search items by current number of pending requests https://github.com/rero/rero-ils/issues/2708 (@Garfield-fr)
+- Questions, discussion (tous)
+
+---
 
 ## Sprints 56-58 (`v1.13.0`)
 
