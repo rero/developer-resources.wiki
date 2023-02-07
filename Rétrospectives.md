@@ -1,3 +1,49 @@
+## Sprint 63 (11 janvier-7 février 2023)
+
+**Horaire**: 2023-02-07, 14:00
+
+**Time Box**: 1h30 max RERO ILS
+
+**Objectifs**: Inspecter l'équipe (individus, interactions, processus,
+définitions); Identifier ce qui se passe bien ainsi que ce qui pourrait être
+amélioré; Prendre des mesures directes pour adapter les processus dans le
+prochain sprint
+
+**Bien**
+
+* Planification du sprint, terminer les US planifiées (IIII)
+* Paires Bertrand-Peter
+* US sécurité terminée avec de l'aide
+* Fonctionnalités intégrées (pas seulement des bug fixs)
+* Finalisation de la US permissions (IIIIIIIII)
+* Finalisation des grosses US chevauchantes (II)
+* Effort sur les spécifications des US
+* Review: gratifiant de voir l'achèvement, voir les choses auxquelles on a pas participé, permet aussi de voir encore des problèmes
+* Release 1.14.1
+* Synchro MEF (III)
+* Réorganisation Scrum porte ses fruits (II)
+
+**À améliorer**
+
+* Ordre de parole devrait être random dans la rétro
+* Manque de ressources, aussi pour UCL, freeze de SONAR (II)
+* Patchs ont dû être faits en urgence sur la 1.14.1 à cause de certains refactorings
+* Pour la prochaine release, vraiment bien tester car beaucoup de temps perdu lors du déploiement pendant la nuit. Reporter ce manque de tests sur les clients qui ne font pas leur travail?
+* **Mieux documenter** ou centraliser les scripts de migration - dans le wiki Github?
+* Structure de MEF, refactoring en cours
+* Problèmes d'env/install, **mieux documenter la procédure**
+* Zenhub, revenir à Taiga ? à discuter ?
+* Spécification des US à améliorer
+* Re-planifier une séance développeur
+* PO et Scrum sont la même personne
+
+**Plan d'action - mesures à prendre**
+
+* Ordre de parole devrait être random dans la rétro
+* Pour la prochaine release, vraiment bien tester
+* Problèmes d'env/install, **mieux documenter la procédure**
+* Re-planifier une séance développeur
+
 ## Sprint 62 (7-21 décembre 2022)
 
 **Horaire**: 2022-12-21, 10:00
