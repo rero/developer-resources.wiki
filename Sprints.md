@@ -2,7 +2,7 @@
 
 ## Sprint 64 (8 février-7 mars 2023)
 
-**Sprint goal :** Implémenter les concepts MEF et terminer le processing des statistiques.
+**Sprint goal :** Terminer le processing des statistiques et standardiser les entités.
 
 **[Sprint Backlog](https://app.zenhub.com/workspaces/rero-ils-620b591efd7383001a42d654/board?repos=99689055,211087149&sprints=Z2lkOi8vcmFwdG9yL1NwcmludC83MDQ2NjA)**
 
